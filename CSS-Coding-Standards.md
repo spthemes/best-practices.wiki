@@ -1,5 +1,5 @@
 ## Structure
-* Use tabs, not spaces, to indent each property.
+* Use hard tabs, not spaces, to indent each property.
 * Add two blank lines between sections and one blank line between blocks in a section and subsections.
 * Each selector should be on its own line, ending in either a comma or an opening curly brace. Property-value pairs should be on their own line, with one tab of indentation and an ending semicolon. The closing brace should be flush left, using the same level of indentation as the opening selector.
 
