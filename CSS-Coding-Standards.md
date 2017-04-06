@@ -109,7 +109,7 @@ Example:
 }
 ```
 
-## Vendor Prefixes
+### Vendor Prefixes
 Vendor prefixes should also be listed alphabetically with prefixes (`-webkit-`) listed above the unprefixed property. Values should be lined up using spaces.
 
 Example:
