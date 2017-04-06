@@ -5,21 +5,21 @@
 
 Correct:
 ```css
-#selector-1,
-#selector-2,
-#selector-3 {
+.selector-1,
+.selector-2,
+.selector-3 {
     background: #fff;
     color: #000;
 }
 ```
 Incorrect:
 ```css
-#selector-1, #selector-2, #selector-3 {
+.selector-1, .selector-2, .selector-3 {
     background: #fff;
     color: #000;
     }
  
-#selector-1 { background: #fff; color: #000; }
+.selector-1 { background: #fff; color: #000; }
 ```
 
 ## Selectors
@@ -30,10 +30,14 @@ With specificity, comes great responsibility. Broad selectors allow us to be eff
 * Use human readable selectors that describe what element(s) they style.
 * Attribute selectors should use double quotes around values.
 * Refrain from using over-qualified selectors, `div.container` can simply be stated as `.container`.
+* Use classes over Ids.
+* Group selectors by specificity (element, class, id) and then by alphabetical order.
 
 Correct:
 ```css
-#comment-form {
+a,
+.comment-link,
+#comment-link {
     margin: 1em 0;
 }
 
@@ -43,19 +47,19 @@ input[type="text"] {
 ```
 Incorrect:
 ```css
-#commentForm { /* Avoid camelcase. */
+.commentForm { /* Avoid camelcase. */
     margin: 0;
 }
  
-#comment_form { /* Avoid underscores. */
+.comment_form { /* Avoid underscores. */
     margin: 0;
 }
  
-div#comment_form { /* Avoid over-qualification. */
+div.comment_form { /* Avoid over-qualification. */
     margin: 0;
 }
  
-#c1-xr { /* What is a c1-xr?! Use a better name. */
+.c1-xr { /* What is a c1-xr?! Use a better name. */
     margin: 0;
 }
  
@@ -76,7 +80,7 @@ Similar to selectors, properties that are too specific will hinder the flexibili
 Correct:
 
 ```css
-#selector-1 {
+.selector-1 {
     background-color: #fff;
     display: block;
     margin: 0;
@@ -86,7 +90,7 @@ Correct:
 Incorrect:
 
 ```css
-#selector-1 {
+.selector-1 {
     background:#FFFFFF;
     display: BLOCK;
     margin-left: 20PX;
@@ -100,7 +104,7 @@ Properties should be listed in alphabetical order.
 Example:
 
 ```css
-#overlay {
+.overlay {
     background: #fff;
     color: #777;
     padding: 10px;
