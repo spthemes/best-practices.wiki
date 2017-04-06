@@ -30,15 +30,26 @@ With specificity, comes great responsibility. Broad selectors allow us to be eff
 * Use human readable selectors that describe what element(s) they style.
 * Attribute selectors should use double quotes around values.
 * Refrain from using over-qualified selectors, `div.container` can simply be stated as `.container`.
-* Use classes over Ids.
+* Use classes over ids.
 * Group selectors by specificity (element, class, id) and then by alphabetical order.
 
 Correct:
 ```css
 a,
-.comment-link,
-#comment-link {
-    margin: 1em 0;
+button,
+input:focus,
+input[type="button"],
+input[type="reset"],
+input[type="submit"],
+textarea:focus,
+.button,
+.gallery img,
+#my-section a {
+	-webkit-transition: all 0.1s ease-in-out;
+	-moz-transition:    all 0.1s ease-in-out;
+	-ms-transition:     all 0.1s ease-in-out;
+	-o-transition:      all 0.1s ease-in-out;
+	transition:         all 0.1s ease-in-out;
 }
 
 input[type="text"] {
