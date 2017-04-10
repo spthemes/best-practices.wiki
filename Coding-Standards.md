@@ -2,7 +2,7 @@ The purpose of the Genesis Child Theme Coding Standards is to create a baseline 
 
 These are based on the WordPress Coding Standards contained in the Coding Standards section of the Core Contributor Handbook, and those standards are part of the best practices that developers and core contributors are recommended to follow.
 
-# Why have coding standards?
+## Why have coding standards?
 
 Coding standards help avoid common coding errors, improve the readability of code, and simplify modification. They ensure that files within the themes appear as if they were created by a single person.
 
