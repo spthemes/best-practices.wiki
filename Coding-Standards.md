@@ -10,13 +10,13 @@ Following the standards means anyone will be able to understand a section of cod
 
 If you are planning to contribute a theme to the StudioPress market place, you need to familiarize yourself with these standards, as any code you submit will need to comply with them.
 
-# Language-specific Standards
+## Language-specific Standards
 
 CSS Coding Standards
 HTML Coding Standards
 JavaScript Coding Standards
 PHP Coding Standards
 
-# Accessibility Standards
+## Accessibility Standards
 
 WordPress is committed to meeting the Web Content Accessibility Guidelines (WCAG) at level AA for all new and updated code. They’ve provided a quick guide to common accessibility issues you should be aware of when creating your themes.
