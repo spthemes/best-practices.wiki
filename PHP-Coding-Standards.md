@@ -39,4 +39,5 @@ style-front.css
 ```
 
 ## Space Usage
-Always put spaces after commas, and on both sides of logical, comparison, string and assignment operators.
+* Always put spaces after commas, and on both sides of logical, comparison, string and assignment operators.
+* There should be a new line at the end of each file.
