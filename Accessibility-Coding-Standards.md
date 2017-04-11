@@ -37,17 +37,17 @@ Skip links provide a mechanism that enables users to navigate directly to conten
 
 ## Links
 
-### Link Text
+* ### Link Text
 
-Link text should describe the resource that it links to – even when the text is read out of context. Some assistive software scans a page for links and presents them to the user as a simple list. In these situations, all the links will be read out of context. So it is important the text used in a link is descriptive. Bare urls should never be used as links.
+	Link text should describe the resource that it links to – even when the text is read out of context. Some assistive software scans a page for links and presents them to the user as a simple list. In these situations, all the links will be read out of context. So it is important the text used in a link is descriptive. Bare urls should never be used as links.
 
-### Link Highlighting
+* ### Link Highlighting
 
-Provide good `:focus` and `:active` link highlighting (both in navigation menus & elsewhere).
+	Provide good `:focus` and `:active` link highlighting (both in navigation menus & elsewhere).
 
-### Link Underlining
+* ### Link Underlining
 
-Generally speaking, links should be underlined if they are outside navigation menus. Using color alone to distinguish links is insufficient as not everyone can perceive color. Underlining link means that users do not have to “mouse scrub” a page or play “guess which text is a link”. Also consider removing the underline as part of your `:hover`/`:active`/`:focus` styling to, again, ensure that you are not relying on color alone.
+	Generally speaking, links should be underlined if they are outside navigation menus. Using color alone to distinguish links is insufficient as not everyone can perceive color. Underlining link means that users do not have to “mouse scrub” a page or play “guess which text is a link”. Also consider removing the underline as part of your `:hover`/`:active`/`:focus` styling to, again, ensure that you are not relying on color alone.
 
 ## jQuery & JavaScript
 
@@ -57,17 +57,17 @@ When implementing jQuery slideshows etc. check that they can be navigated by key
 
 ## Testing
 
-### Validation
+* ### Validation
 
-Validate your theme’s markup and CSS. Validation still represents the best way of ensuring that your theme’s pages are displayed to their best advantage across a whole range of web software.
+	Validate your theme’s markup and CSS. Validation still represents the best way of ensuring that your theme’s pages are displayed to their best advantage across a whole range of web software.
 
-### Accessibility Testing Tools
+* ### Accessibility Testing Tools
 
-Unlike markup & CSS validators that operate using a strict binary “Right/Wrong” approach, accessibility validators have to try and audit complex scenarios. Consequently, their reports can include false positives and/or negatives. Again, do not be afraid to use your best judgement in these situations or ask around. There are plenty of accessibility-related resources — including forums — that can help.
+	Unlike markup & CSS validators that operate using a strict binary “Right/Wrong” approach, accessibility validators have to try and audit complex scenarios. Consequently, their reports can include false positives and/or negatives. Again, do not be afraid to use your best judgement in these situations or ask around. There are plenty of accessibility-related resources — including forums — that can help.
 
-### Cross-Browser Testing
+* ### Cross-Browser Testing
 
-Remember to check your theme's output in the current versions of Internet Explorer, Firefox, Chrome, Opera, and Safari. Those using Mac’s built-in screen reader, VoiceOver, may not have an option to use anything other than Safari. Users of the voice recognition software, Dragon Naturally Speaking, may rely on Internet Explorer to effectively navigate web pages. Opera is a popular browser choice amongst disabled users due to its many, inbuilt, accessibility features.
+	Remember to check your theme's output in the current versions of Internet Explorer, Firefox, Chrome, Opera, and Safari. Those using Mac’s built-in screen reader, VoiceOver, may not have an option to use anything other than Safari. Users of the voice recognition software, Dragon Naturally Speaking, may rely on Internet Explorer to effectively navigate web pages. Opera is a popular browser choice amongst disabled users due to its many, inbuilt, accessibility features.
 
 ## Things to Avoid
 * Spawning New Windows or Tabs
