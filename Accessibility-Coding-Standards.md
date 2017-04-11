@@ -20,3 +20,9 @@ The WordPress project aims to maintain color contrast accessibility at <a href="
 * For font-sizes 24px or larger, or 19px when bold, the color contrast ratio must be a minimum of 3:1.
 * Test your design palette in a <a href="https://developer.wordpress.org/themes/functionality/accessibility/#contrast-color-testing">color blindness simulator</a>.
 * Avoid using color alone to distinguish important elements.
+
+## Keyboard Accessibility
+
+Users must be able to reach and successfully interact with all elements on the page that are actionable, including all form inputs, buttons and links by using the keyboard. They must be able to see a visual indicator of keyboard focus. You should be aware that keyboard events may operate differently when a screen reader is running.
+
+If you can complete an action with a mouse, you must also be able to complete that action using the keyboard.
