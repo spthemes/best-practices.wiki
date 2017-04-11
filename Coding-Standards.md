@@ -17,6 +17,8 @@ If you are planning to contribute a theme to the StudioPress market place, you n
 			<li><a href="/spthemes/best-practices/wiki/HTML-Coding-Standards" class="wiki-page-link">HTML Coding Standards</a></li>
 			<li><a href="/spthemes/best-practices/wiki/JavaScript-Coding-Standards" class="wiki-page-link">JavaScript Coding Standards</a></li>
 <li><a href="/spthemes/best-practices/wiki/Accessibility-Coding-Standards" class="wiki-page-link">Accessibility Coding Standards</a></li></ul>
+
+
 ## Accessibility Standards
 
 WordPress is committed to meeting the Web Content Accessibility Guidelines (WCAG) at level AA for all new and updated code. They’ve provided a quick guide to common accessibility issues you should be aware of when creating your themes.
