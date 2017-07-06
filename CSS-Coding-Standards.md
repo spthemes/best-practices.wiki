@@ -1,3 +1,12 @@
+## Organizing
+Stylesheets in third-party themes are encouraged (but not required) to match StudioPress-style organizing strategies. This helps users feel like your theme is "familiar" when purchasing, and is a good user experience decision. Generally, this means:
+
+- Including a Table of Contents.
+- Minifying third-party CSS blocks, like Normalize.css styles.
+- Positioning media queries all together and at the bottom, instead of in-line.
+
+An example to follow and use as a reference is the [Genesis Sample theme's stylesheet](https://github.com/copyblogger/genesis-sample/blob/develop/style.css).
+
 ## Structure
 * Use hard tabs, not spaces, to indent each property.
 * Add two blank lines between sections and one blank line between blocks in a section and subsections.
