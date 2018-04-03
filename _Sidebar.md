@@ -8,4 +8,5 @@
 <li><a href="/spthemes/best-practices/wiki/Accessibility-Coding-Standards" class="wiki-page-link">Accessibility Coding Standards</a></li></ul>
 <li><strong><a href="/spthemes/best-practices/wiki/Documentation-Standards" class="wiki-page-link">Documentation Standards</a></strong></li>
 <li><strong><a href="/spthemes/best-practices/wiki/Updating-Standards" class="wiki-page-link">Updating Standards</a></strong></li>
+<li><strong><a href="/spthemes/best-practices/wiki/Plugin-integrations" class="wiki-page-link">Plugin Integrations</a></strong></li>
 </ul>
