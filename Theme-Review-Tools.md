@@ -6,4 +6,4 @@
 ## Accessibility
 * [Lighthouse](https://developers.google.com/web/tools/lighthouse/)
 * [wA11y – The Web Accessibility Toolbox](https://wordpress.org/plugins/wa11y/)
-* [ax](https://chrome.google.com/webstore/detail/axe/lhdoppojpmngadmnindnejefpokejbdd?hl=en-US)
+* [axe](https://chrome.google.com/webstore/detail/axe/lhdoppojpmngadmnindnejefpokejbdd?hl=en-US)
