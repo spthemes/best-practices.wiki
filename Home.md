@@ -1,5 +1,6 @@
 The purpose of the Genesis Child Theme Best Practices is to create a baseline for child themes within the Genesis community. They are based on the <a href="https://make.wordpress.org/core/handbook/best-practices/">WordPress Best Practices</a> and those used in the Genesis Framework.
 <ul>
+        <li><strong><a href="/spthemes/best-practices/wiki/How-We-Test" class="wiki-page-link">How We Test</a></strong>
 	<li><strong><a href="/spthemes/best-practices/wiki/Coding-Standards" class="wiki-page-link">Coding Standards</a></strong>
 		<ul><li><a href="/spthemes/best-practices/wiki/PHP-Coding-Standards" class="wiki-page-link">PHP Coding Standards</a></li>
 			<li><a href="/spthemes/best-practices/wiki/CSS-Coding-Standards" class="wiki-page-link">CSS Coding Standards</a></li>
