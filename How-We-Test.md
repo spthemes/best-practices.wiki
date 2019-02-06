@@ -10,4 +10,4 @@ We check that:
 3. All strings are translatable with a text domain that matches the theme name, and a .pot file has been generated.
 4. An accessibility test using a tool such as [Lighthouse](https://developers.google.com/web/tools/lighthouse/) reveals no issues specific to the theme’s design or imported content.
 
-You may also wish to review [other tools we use for testing](#) when doing your own theme tests.
+You may also wish to review [other tools we use for testing](https://github.com/spthemes/best-practices/wiki/Theme-Review-Tools) when doing your own theme tests.
