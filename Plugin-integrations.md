@@ -10,7 +10,7 @@ Display:
 * [Genesis Simple FAQ](https://wordpress.org/plugins/genesis-simple-faq/)
 * [Genesis Simple Share](https://wordpress.org/plugins/genesis-simple-share/)
 
-The following is no longer required with Genesis 3.1+. Instead, we suggest testing with Genesis sidebar settings to remove the title and/or breadcrumbs.
+**The following is no longer required with Genesis 3.1+**. Instead, we suggest testing with Genesis sidebar settings to remove the title and/or breadcrumbs.
 
 * [Genesis Title Toggle](https://wordpress.org/plugins/genesis-title-toggle/) (Support Recommended)*
 
